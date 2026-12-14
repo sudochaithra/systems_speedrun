@@ -2,9 +2,6 @@
 
 **INTRO:**  Speedrunning through the computing stack for a classic hardware and RF/network hacker & tinkerer.
 
-**RULES:**
-- **Build then Theory:** Start at a terminal, a breadboard, or an antenna. Open a textbook or datasheet when I actually hit a wall.
-
 ---
 
 <tt>˗ˏˋ ★ ˎˊ˗ `STAGE 0: REAL LINUX & BARE C`</tt>
@@ -18,7 +15,7 @@
 <a href="N2T2.pdf"><img src="https://img.shields.io/badge/Nand_to_Tetris-Part_2-0056D2?style=for-the-badge&logo=coursera&logoColor=white" alt="Nand to Tetris Part 2"></a>
 
 - **Harvard CS 61 (Systems Programming)** · [`open gist`](https://github.com)<br>
-	Combines your C knowledge with architecture on real x86-64 Linux machines—covering assembly, memory exploits, caching, kernel traps, and concurrency.
+	Combines C knowledge with architecture on real x86-64 Linux machines—covering assembly, memory exploits, caching, kernel traps, and concurrency.
 
 - **Beej’s Guide to Network Programming** · [`open gist`](https://github.com)<br>
   Write pure C on Linux using POSIX sockets, file descriptors, and raw network I/O.<br>
